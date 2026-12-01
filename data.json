@@ -98,6 +98,10 @@
       "2026-11": {
         "amount": 200.0,
         "date": "2026-11-02"
+      },
+      "2026-12": {
+        "amount": 200.0,
+        "date": "2026-12-01"
       }
     },
     "童": {
@@ -184,9 +188,9 @@
       }
     ],
     "opening_total": 536.6,
-    "contributions_since_opening": 3200.0,
+    "contributions_since_opening": 3400.0,
     "spending_since_opening": 2526.15,
-    "current": 1210.45,
+    "current": 1410.45,
     "note": "余额已于2026年9月26日转交给 Tim 保管"
   },
   "spending_start_date": "2026-09-26",
