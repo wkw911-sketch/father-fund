@@ -181,8 +181,8 @@
     ],
     "opening_total": 536.6,
     "contributions_since_opening": 3000.0,
-    "spending_since_opening": 2013.15,
-    "current": 1523.45,
+    "spending_since_opening": 2413.15,
+    "current": 1123.45,
     "note": "余额已于2026年9月26日转交给 Tim 保管"
   },
   "spending_start_date": "2026-09-26",
@@ -221,6 +221,11 @@
       "date": "2026-11-18",
       "description": "爸爸纸尿裤（2包）",
       "amount": 39.8
+    },
+    {
+      "date": "2026-12-01",
+      "description": "买鸡",
+      "amount": 400.0
     }
   ]
 }
